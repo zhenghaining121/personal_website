@@ -12,7 +12,7 @@ title: "Principle Investigator"
       <h1 class="pi-name">Prof. Zheng Haining</h1>
       <div class="chinese-name-row">郑海宁</div>
       <p class="pi-institution">School of Physics</p>
-      <p class="pi-university">Southeastern University</p>
+      <p class="pi-university">Southeast University</p>
     </div>
     <div class="social-links">
       <a href="mailto:e0546197@u.nus.edu" title="Email"><i class="fas fa-envelope"></i></a>
@@ -25,7 +25,7 @@ title: "Principle Investigator"
         <li>
           <span class="list-duration">2027 - Present</span>
           <span class="list-main">Professor</span>
-          <span class="list-sub">Southern University, Nanjing, China</span>
+          <span class="list-sub">Southeast University, Nanjing, China</span>
         </li>
         <li>
           <span class="list-duration">2024 - 2027</span>
@@ -48,7 +48,7 @@ title: "Principle Investigator"
   <div class="profile-right-col">
     <div class="bio-section">
       <p class="bio-text">
-        <strong>Prof. Zheng Haining</strong> is a <strong>professor</strong> and <strong>doctoral supervisor</strong> in the School of Physics at <strong>Southeastern University</strong>. She received her Ph.D. from the National University of Singapore (NUS) under the supervision of Prof. Loh Kian Ping. She subsequently worked as a Postdoctoral Research Fellow at Nanyang Technological University (NTU), collaborating with Prof. Lee Pooi See.
+        <strong>Prof. Zheng Haining</strong> is a <strong>professor</strong> and <strong>doctoral supervisor</strong> in the School of Physics at <strong>Southeast University</strong>. She received her Ph.D. from the National University of Singapore (NUS) under the supervision of Prof. Loh Kian Ping. She subsequently worked as a Postdoctoral Research Fellow at Nanyang Technological University (NTU), collaborating with Prof. Lee Pooi See.
       </p>   
       <p class="bio-text">
         Prof. Zheng’s research primarily focuses on the intrinsic physical mechanisms of novel ferroic materials and their cross-disciplinary applications in flexible magnetoelectric information devices. Her research was selected as one of the "<strong>Top 50 Physics Articles</strong>" by <em>Nat. Commun.</em> and featured as a cover in <em>Matter</em>. 
